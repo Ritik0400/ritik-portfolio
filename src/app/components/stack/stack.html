@@ -1,0 +1,16 @@
+<section id="stack" class="section-shell stack-section">
+  <div class="section-kicker reveal"><span>03</span><span>Engineering Stack</span><span>End to end</span></div>
+  <div class="section-heading reveal"><h2>One system. Multiple layers.</h2><p>My work is strongest where frontend behavior, backend contracts, data flow, and runtime reliability have to agree.</p></div>
+  <div class="stack-system reveal" id="stackSystem">
+    <div class="stack-center"><span>FULL</span><strong>STACK</strong><span>SYSTEM</span></div>
+    <button class="stack-cluster cluster-frontend" [class.active]="selected() === 'frontend'" [attr.aria-pressed]="selected() === 'frontend'" (click)="select('frontend')"><span class="cluster-index">A</span><strong>Frontend</strong><small>Interaction & state</small></button>
+    <button class="stack-cluster cluster-backend" [class.active]="selected() === 'backend'" [attr.aria-pressed]="selected() === 'backend'" (click)="select('backend')"><span class="cluster-index">B</span><strong>Backend</strong><small>Services & contracts</small></button>
+    <button class="stack-cluster cluster-data" [class.active]="selected() === 'data'" [attr.aria-pressed]="selected() === 'data'" (click)="select('data')"><span class="cluster-index">C</span><strong>Data & Events</strong><small>Persistence & flow</small></button>
+    <button class="stack-cluster cluster-cloud" [class.active]="selected() === 'cloud'" [attr.aria-pressed]="selected() === 'cloud'" (click)="select('cloud')"><span class="cluster-index">D</span><strong>Cloud & Delivery</strong><small>Runtime & operations</small></button>
+    <svg class="stack-lines" viewBox="0 0 1000 640" preserveAspectRatio="none" aria-hidden="true"><path d="M500 320 C385 320 350 180 235 180"/><path d="M500 320 C615 320 650 180 765 180"/><path d="M500 320 C385 320 350 470 235 470"/><path d="M500 320 C615 320 650 470 765 470"/></svg>
+  </div>
+  <div class="stack-detail reveal" aria-live="polite">
+    <div class="stack-detail-title"><span>{{ current().label }}</span><span>{{ current().purpose }}</span></div>
+    <div class="stack-chips">@for (chip of current().chips; track chip) { <span>{{ chip }}</span> }</div>
+  </div>
+</section>

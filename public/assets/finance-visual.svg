@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" role="img" aria-labelledby="title desc">
+  <title id="title">Personal finance analytics dashboard visualization</title>
+  <desc id="desc">Abstract dark financial dashboard with trend lines, KPI cards and category chart.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101229"/><stop offset="1" stop-color="#07101d"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#49d9ff"/><stop offset="1" stop-color="#9d6cff"/></linearGradient>
+  </defs>
+  <rect width="1000" height="650" rx="38" fill="url(#bg)"/>
+  <g fill="#151d31" stroke="#2c3954" stroke-width="2">
+    <rect x="55" y="55" width="205" height="118" rx="20"/><rect x="282" y="55" width="205" height="118" rx="20"/><rect x="509" y="55" width="205" height="118" rx="20"/><rect x="736" y="55" width="209" height="118" rx="20"/>
+    <rect x="55" y="206" width="604" height="353" rx="24"/><rect x="682" y="206" width="263" height="353" rx="24"/>
+  </g>
+  <g font-family="Arial, sans-serif" fill="#90a4c5"><text x="78" y="92" font-size="20">TRANSACTIONS</text><text x="305" y="92" font-size="20">CATEGORIES</text><text x="532" y="92" font-size="20">TOTAL FLOW</text><text x="759" y="92" font-size="20">AVG TXN</text></g>
+  <g font-family="Arial, sans-serif" fill="#f2f7ff" font-weight="700"><text x="78" y="142" font-size="35">1,248</text><text x="305" y="142" font-size="35">14</text><text x="532" y="142" font-size="35">$42.8K</text><text x="759" y="142" font-size="35">$84.36</text></g>
+  <g stroke="#293650" stroke-width="2"><path d="M98 280H617M98 355H617M98 430H617M98 505H617"/><path d="M145 248V520M250 248V520M355 248V520M460 248V520M565 248V520"/></g>
+  <path d="M99 451 C160 432 193 376 249 391 S341 450 398 399 S492 303 614 324" fill="none" stroke="url(#line)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M99 472 C166 486 224 431 281 448 S401 500 475 444 S555 406 614 419" fill="none" stroke="#ff8057" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+  <circle cx="812" cy="371" r="91" fill="none" stroke="#293650" stroke-width="46"/><path d="M812 280a91 91 0 0 1 79 137" fill="none" stroke="#49d9ff" stroke-width="46"/><path d="M891 417a91 91 0 0 1-120 31" fill="none" stroke="#9d6cff" stroke-width="46"/><path d="M771 448a91 91 0 0 1-43-89" fill="none" stroke="#ff8057" stroke-width="46"/>
+  <g font-family="Arial, sans-serif" fill="#dbe9ff"><text x="79" y="247" font-size="25" font-weight="700">Income vs Expense</text><text x="711" y="247" font-size="25" font-weight="700">Category Mix</text><text x="79" y="602" font-size="23" opacity=".72">Python · Streamlit · PostgreSQL · Pandas · Altair</text></g>
+</svg>

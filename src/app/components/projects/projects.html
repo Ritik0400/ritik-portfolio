@@ -1,0 +1,31 @@
+<section id="work" class="section-shell work-section">
+  <div class="section-kicker reveal"><span>02</span><span>Selected Work</span><span>GitHub projects</span></div>
+  <div class="section-heading reveal"><h2>Systems, not demos.</h2><p>Independent work spanning computer vision and financial analytics, with architecture and implementation available on GitHub.</p></div>
+
+  @for (project of projects; track project.key) {
+    <article class="project reveal tilt-card" [class.project-parktrack]="project.key === 'parktrack'" [class.project-finance]="project.key === 'finance'" (pointermove)="tilt($event)" (pointerleave)="resetTilt($event)">
+      <div class="project-copy">
+        <div class="project-index">{{ project.index }} / {{ project.eyebrow }}</div>
+        <h3>{{ project.name }}</h3>
+        <p>{{ project.description }}</p>
+        <div class="project-tags">@for (tag of project.tags; track tag) { <span>{{ tag }}</span> }</div>
+        <div class="project-actions"><a [href]="project.repo" target="_blank" rel="noopener noreferrer">View repository <span>↗</span></a><button class="project-detail-btn" [attr.aria-label]="'View architecture for ' + project.name" (click)="openProject(project)">Architecture <span>+</span></button></div>
+      </div>
+      <div class="project-visual"><img [src]="project.visual" [alt]="project.visualAlt"></div>
+    </article>
+  }
+</section>
+
+@if (selectedProject(); as project) {
+  <div class="project-dialog-overlay" role="presentation" (click)="closeProject()">
+    <section class="project-dialog angular-dialog" role="dialog" aria-modal="true" aria-labelledby="project-dialog-title" (click)="$event.stopPropagation()">
+      <button class="dialog-close" aria-label="Close project architecture" (click)="closeProject()">×</button>
+      <div class="dialog-index">{{ project.index }} / {{ project.name.toUpperCase() }}</div>
+      <h3 id="project-dialog-title">{{ project.title }}</h3>
+      <p>{{ project.lead }}</p>
+      <div class="architecture-flow">@for (item of project.flow; track item; let i = $index) { @if (i > 0) { <i>→</i> } <span>{{ item }}</span> }</div>
+      <div class="dialog-columns"><div><span>What it does</span><ul>@for (feature of project.features; track feature) { <li>{{ feature }}</li> }</ul></div><div><span>Engineering</span><ul>@for (item of project.engineering; track item) { <li>{{ item }}</li> }</ul></div></div>
+      <a [href]="project.repo" target="_blank" rel="noopener noreferrer">Open GitHub repository ↗</a>
+    </section>
+  </div>
+}

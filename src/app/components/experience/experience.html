@@ -1,0 +1,49 @@
+<section id="experience" class="section-shell experience-section">
+  <div class="section-kicker reveal"><span>01</span><span>Experience</span><span>2019 — Present</span></div>
+  <div class="section-heading reveal">
+    <h2>Enterprise systems. Full-stack ownership.</h2>
+    <p>Professional work across healthcare, banking, hybrid cloud, support platforms, and manufacturing ERP — from user workflows to services, data, events, and production delivery.</p>
+  </div>
+
+  <div class="experience-list reveal">
+    @for (experience of experiences; track experience.company; let i = $index) {
+      <article class="experience-item" [class.open]="openIndex() === i">
+        <button class="experience-trigger" [attr.aria-expanded]="openIndex() === i" [attr.aria-controls]="'experience-panel-' + i" (click)="toggle(i)">
+          <span class="exp-no">{{ (i + 1).toString().padStart(2, '0') }}</span>
+          <span class="exp-company-wrap">
+            <span class="exp-company">{{ experience.company }}</span>
+            <span class="exp-location">{{ experience.location }}</span>
+            <span class="exp-mobile-meta">{{ experience.role }} · {{ experience.date }}</span>
+          </span>
+          <span class="exp-role">{{ experience.role }}</span>
+          <span class="exp-date">{{ experience.date }}</span>
+          <span class="exp-toggle">{{ openIndex() === i ? '−' : '+' }}</span>
+        </button>
+
+        <div class="experience-panel" [id]="'experience-panel-' + i">
+          <div>
+            <div class="experience-inner">
+              @for (project of experience.projects; track project.name) {
+                <div class="exp-project-block">
+                  <div class="exp-project-head">
+                    <div>
+                      <p class="exp-project">{{ project.name }}</p>
+                      @if (project.date) { <span class="exp-project-date">{{ project.date }}</span> }
+                    </div>
+                  </div>
+                  <p class="exp-summary">{{ project.summary }}</p>
+                  <div class="exp-stack">
+                    @for (tech of project.stack; track tech) { <span>{{ tech }}</span> }
+                  </div>
+                  <ul class="exp-highlights">
+                    @for (highlight of project.highlights; track highlight) { <li>{{ highlight }}</li> }
+                  </ul>
+                </div>
+              }
+            </div>
+          </div>
+        </div>
+      </article>
+    }
+  </div>
+</section>

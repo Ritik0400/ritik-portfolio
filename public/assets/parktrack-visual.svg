@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" role="img" aria-labelledby="title desc">
+  <title id="title">ParkTrack vehicle detection visualization</title>
+  <desc id="desc">Abstract parking lot interface with vehicle detection boxes and scanning lines.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#091224"/>
+      <stop offset="1" stop-color="#071018"/>
+    </linearGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4fd8ff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#4fd8ff" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#4fd8ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="650" rx="38" fill="url(#bg)"/>
+  <g opacity=".32" stroke="#6b7b95" stroke-width="2">
+    <path d="M0 170H1000M0 330H1000M0 490H1000"/>
+    <path d="M150 0V650M350 0V650M550 0V650M750 0V650M950 0V650"/>
+  </g>
+  <g fill="#111d2d" stroke="#66758c" stroke-width="3">
+    <path d="M120 235h210c38 0 62 20 72 48l18 57H80l18-57c10-28 31-48 62-48Z"/>
+    <circle cx="145" cy="347" r="28" fill="#071018"/><circle cx="352" cy="347" r="28" fill="#071018"/>
+    <path d="M570 275h205c38 0 58 17 69 47l16 52H526l16-52c9-30 29-47 58-47Z"/>
+    <circle cx="586" cy="380" r="26" fill="#071018"/><circle cx="802" cy="380" r="26" fill="#071018"/>
+  </g>
+  <g fill="none" stroke="#4fd8ff" stroke-width="4">
+    <rect x="63" y="214" width="374" height="171" rx="10"/>
+    <rect x="509" y="255" width="370" height="159" rx="10"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="28" font-weight="700">
+    <rect x="63" y="176" width="200" height="40" rx="8" fill="#4fd8ff"/><text x="81" y="205" fill="#031019">MATCH 98.7%</text>
+    <rect x="509" y="217" width="207" height="40" rx="8" fill="#ff637d"/><text x="527" y="246" fill="#1b070b">BLACKLISTED</text>
+  </g>
+  <rect x="0" y="116" width="1000" height="7" fill="url(#scan)"/>
+  <g fill="#dbe9ff" font-family="Arial, sans-serif">
+    <text x="62" y="555" font-size="34" font-weight="700">Vehicle Re-identification</text>
+    <text x="62" y="597" font-size="23" opacity=".72">YOLO · OpenCLIP · FAISS · FastAPI · PostgreSQL</text>
+  </g>
+</svg>

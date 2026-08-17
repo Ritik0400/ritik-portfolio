@@ -1,0 +1,26 @@
+<header class="site-header" id="top" [class.scrolled]="scrolled()">
+  <a class="brand" href="#top" aria-label="Ritik Shrivastava home"><span>R</span><span>S</span></a>
+  <nav class="desktop-nav" aria-label="Primary navigation">
+    <a href="#experience" [class.active]="activeSection() === 'experience'">Experience</a>
+    <a href="#work" [class.active]="activeSection() === 'work'">Work</a>
+    <a href="#stack" [class.active]="activeSection() === 'stack'">Stack</a>
+    <a href="#about" [class.active]="activeSection() === 'about'">About</a>
+    <a href="#contact" [class.active]="activeSection() === 'contact'">Contact</a>
+  </nav>
+  <div class="header-actions">
+    <a class="resume-link" href="assets/Ritik_Shrivastava_Resume.pdf" target="_blank" rel="noopener noreferrer">Résumé <span>↗</span></a>
+    <button class="menu-toggle" [class.open]="menuOpen()" [attr.aria-label]="menuOpen() ? 'Close menu' : 'Open menu'" [attr.aria-expanded]="menuOpen()" (click)="toggleMenu()"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-menu" [class.open]="menuOpen()" [attr.aria-hidden]="!menuOpen()">
+  <nav aria-label="Mobile navigation">
+    <a href="#experience" (click)="closeMenu()">01 / Experience</a>
+    <a href="#work" (click)="closeMenu()">02 / Work</a>
+    <a href="#stack" (click)="closeMenu()">03 / Stack</a>
+    <a href="#about" (click)="closeMenu()">04 / About</a>
+    <a href="#contact" (click)="closeMenu()">05 / Contact</a>
+  </nav>
+  <div class="mobile-resume"><a href="assets/Ritik_Shrivastava_Resume.pdf" target="_blank" rel="noopener noreferrer" (click)="closeMenu()">Résumé ↗</a></div>
+  <div class="mobile-meta">Hammond, Indiana · Central Time</div>
+</div>

@@ -1,0 +1,23 @@
+<section class="hero section-shell" aria-labelledby="hero-title" (pointermove)="moveOrbit($event)">
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="hero-orbit" aria-hidden="true" [style.--orbit-x]="orbitX() + 'px'" [style.--orbit-y]="orbitY() + 'px'">
+    <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+    <div class="system-node node-ui">UI</div><div class="system-node node-api">API</div><div class="system-node node-data">DATA</div><div class="system-node node-cloud">CLOUD</div>
+    <div class="core-node">RS</div>
+  </div>
+  <div class="hero-content reveal">
+    <div class="eyebrow"><span class="pulse-dot"></span> Senior Full Stack Developer</div>
+    <h1 id="hero-title"><span>RITIK</span><span>SHRIVASTAVA</span></h1>
+    <p class="hero-copy">I engineer enterprise systems end to end — from responsive interfaces and application state to APIs, data, event-driven services, and cloud runtime.</p>
+    <div class="hero-cta-row">
+      <a class="primary-cta magnetic" href="#experience">Explore my experience <span>↓</span></a>
+      <a class="text-cta" href="mailto:ritik.shriv@gmail.com">ritik.shriv@gmail.com <span>↗</span></a>
+    </div>
+  </div>
+  <div class="hero-meta reveal">
+    <div><span class="meta-number">~8</span><span class="meta-label">Years building software</span></div>
+    <div><span class="meta-number">04</span><span class="meta-label">Enterprise domains</span></div>
+    <div><span class="meta-number">50/50</span><span class="meta-label">Client ↔ Server mindset</span></div>
+  </div>
+  <a href="#experience" class="scroll-hint" aria-label="Scroll to experience"><span>Scroll</span><i></i></a>
+</section>

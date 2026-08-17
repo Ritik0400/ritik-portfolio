@@ -1,0 +1,29 @@
+<section class="skill-banner" aria-label="Core engineering skills">
+  <div class="skill-banner-shell">
+    <div class="skill-banner-label" aria-hidden="true">
+      <span>FULL STACK</span>
+      <strong>TOOLKIT</strong>
+    </div>
+
+    <div class="skill-marquee" aria-label="Angular, TypeScript, RxJS, NgRx, Java, Spring Boot, Node.js, REST, GraphQL, WebSockets, PostgreSQL, MongoDB, Redis, Kafka, OpenSearch, AWS, Docker, Kubernetes, Jenkins, Terraform, Playwright">
+      <div class="skill-marquee-track">
+        <div class="skill-marquee-group">
+          @for (skill of skills; track skill) {
+            <span class="skill-pill">{{ skill }}</span>
+            <i aria-hidden="true"></i>
+          }
+        </div>
+        <div class="skill-marquee-group" aria-hidden="true">
+          @for (skill of skills; track skill) {
+            <span class="skill-pill">{{ skill }}</span>
+            <i aria-hidden="true"></i>
+          }
+        </div>
+      </div>
+    </div>
+
+    <div class="skill-banner-status" aria-hidden="true">
+      <span>UI</span><span>API</span><span>DATA</span><span>CLOUD</span>
+    </div>
+  </div>
+</section>
